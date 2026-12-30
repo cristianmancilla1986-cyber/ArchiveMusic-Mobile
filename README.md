@@ -1,1 +1,25 @@
-# ArchiveMusic Mobile`r`n`r`n**Version:** 2.17`r`n**Version code:** 23`r`n**Package:** com.crisiptv.archivemusic`r`n`r`nAplicación Android para reproducción y exploración de música y video.`r`n`r`n## Instalación`r`n1. Descarga ArchiveMusic-Mobile-v2.17.apk.`r`n2. Abre el APK en Android.`r`n3. Si se solicita, autoriza la instalación desde esta fuente.`r`n`r`n## Seguridad y actualizaciones`r`nEsta compilación es Release firmada. Las futuras actualizaciones deben conservar la misma clave de firma.`r`n`r`nEste repositorio publica únicamente el APK Mobile; no contiene el código fuente ni las claves privadas.
+# ArchiveMusic Mobile
+
+**Version:** 2.18
+**Version code:** 24
+**Package:** `com.crisiptv.archivemusic`
+
+Aplicación Android para reproducción y exploración de música y video.
+
+## Novedades en v2.18
+- Búsqueda completa con pestañas **Todos**, **Canciones**, **Álbumes**, **Sencillos y EPs** y **Playlists**, paginación real y discografía expandida por artista.
+- Respaldo automático de búsqueda en YouTube y `music_videos` para artistas independientes o clásicos.
+- Portada dinámica con renovación automática y botón **Renovar portada**.
+- Descarga de canciones y álbumes completos para escuchar sin conexión (`Music/ArchiveMusic/`).
+- Videos con favoritos, listas de reproducción, sugerencias reales, canal del uploader y PiP mejorado.
+- Inicio de sesión opcional con tu cuenta de YouTube en **Mi música** y control de ráfagas en descargas.
+
+## Instalación
+1. Descarga `ArchiveMusic-Mobile-v2.18.apk`.
+2. Abre el APK en Android.
+3. Si se solicita, autoriza la instalación desde esta fuente.
+
+## Seguridad y actualizaciones
+Esta compilación es Release firmada. Las futuras actualizaciones deben conservar la misma clave de firma.
+
+Este repositorio publica únicamente el APK Mobile; no contiene el código fuente ni las claves privadas.
